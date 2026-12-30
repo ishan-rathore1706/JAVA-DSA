@@ -19,13 +19,50 @@ public class FirstOccurence {
      public static void main(String[] args) {
         
      int arr[]={1, 1,1,1,2};
-     int k=1;
-     int low=0,high=arr.length-1,mid=0;
-                boolean flag=true;
+     int k=6;
 
-                while(low<=high)
-                {
+     //This is a possible solution but there are better solutions available
+
+    int low=0,high=arr.length-1,mid=0;int index=-1;
+    
+           //  boolean flag=true;
+
+//                 while(low<=high)
+//                 {
+//                     mid=(low+high)/2;
+//                     if(arr[mid]>k)
+//                     high=mid-1;
+
+//                     else if(arr[mid]<k)
+//                     low=mid+1;
+
+//                     else
+//                     {  
+//                        flag=false;
+//                          break;
+//                     }
+                    
+                  
+//                 }
+
+//     if(flag)
+//     System.out.println(-1);
+    
+//     else
+//     {
+//      while(mid>0&&arr[mid]==arr[mid-1])
+// {
+//     mid--;
+// }
+    
+//    System.out.println(mid);
+// }
+
+while(low<=high)
+{
+    
                     mid=(low+high)/2;
+
                     if(arr[mid]>k)
                     high=mid-1;
 
@@ -34,24 +71,10 @@ public class FirstOccurence {
 
                     else
                     {  
-                       flag=false;
-                         break;
+                        index=mid;
+                        high=mid-1;
                     }
-                    
-                  
-                }
-
-    if(flag)
-    System.out.println(-1);
-    
-    else
-    {
-     while(mid>0&&arr[mid]==arr[mid-1])
-{
-    mid--;
 }
-    
-   System.out.println(mid);
-}
+System.out.println(index);
 }
 }
